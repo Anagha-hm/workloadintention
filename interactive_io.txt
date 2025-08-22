@@ -1,0 +1,6 @@
+comm: web_browser
+cpu_usage: 25.5
+io_rate: 102400
+burst_count: 3
+avg_burst_time: 40
+idle_time_pct: 60

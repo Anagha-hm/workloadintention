@@ -1,0 +1,6 @@
+comm: video_encoder
+cpu_usage: 45.3
+io_rate: 256000
+burst_count: 2
+avg_burst_time: 80
+idle_time_pct: 35

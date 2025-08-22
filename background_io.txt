@@ -1,0 +1,6 @@
+comm: system_logger
+cpu_usage: 5.1
+io_rate: 10240
+burst_count: 0
+avg_burst_time: 0
+idle_time_pct: 90

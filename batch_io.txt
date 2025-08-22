@@ -1,0 +1,6 @@
+comm: data_processing
+cpu_usage: 75.2
+io_rate: 512000
+burst_count: 1
+avg_burst_time: 0
+idle_time_pct: 10
